@@ -6,4 +6,4 @@ TODO:
 * Create has_period() function for is_float
 * Create devices.c/devices.h
 * Assign string is missing end \0.
-* Add %, RND with a BANK2 to define top boundary, BANK1 to store result.
+* Add %, RND with a BANK2 to define top boundary, BANK1 to store result, LOG with root in BANK1, base in BANK2, answer in BANK1.
