@@ -7,4 +7,4 @@ TODO:
 * Create devices.c/devices.h
 * Assign string is missing end \0.
 * Add %, RND with a BANK2 to define top boundary, BANK1 to store result, LOG with root in BANK1, base in BANK2, answer in BANK1 / nth root.
-* Create set_mnemonic()
+* Create set_mnemonic() for instructions.c
