@@ -8,3 +8,4 @@ TODO:
 * Assign string is missing end \0.
 * Add %, RND with a BANK2 to define top boundary, BANK1 to store result, LOG with root in BANK1, base in BANK2, answer in BANK1 / nth root.
 * Split print () function into two: one for interpreter messages that aren't debug/error (info()), one for the output of the program defined by device.
+* Add VER instruction to identify what version of snowflake code is used
